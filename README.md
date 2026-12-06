@@ -19,6 +19,10 @@ Open the game's folder (Steam: right click on the game then Manage → Browse Lo
 
 Start the game and that's it!
 
+## Uninstalling
+
+Run the MelonLoader installer .exe file again, choose I Expect You to Die 2, click Uninstall.
+
 ## Compilation
 This is for advanced users only. If your looking to just use this mod, see above.
 
