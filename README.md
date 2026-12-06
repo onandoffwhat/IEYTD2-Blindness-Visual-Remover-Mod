@@ -24,6 +24,6 @@ This is for advanced users only. If your looking to just use this mod, see above
 
 - Install MelonLoader and launch the game once
 - Clone the repository
-- Run build.py --game-dir `put gamedir here`
+- Run `build.py --game-dir` add the game directory after game-dir
 
 Your files are now in the dist folder
