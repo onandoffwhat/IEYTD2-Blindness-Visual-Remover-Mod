@@ -2,7 +2,7 @@
 
 Okay, basically, this mod allows you to walk around without getting blinded in I Expect You to Die 2. Very simple, it disables objects that end with _BlindVolumes and the object PlayerBlindnessVisual.
 
-This only is for the PCVR version of IEYTD2 (works both for Steam and Meta Horizon)
+This is only for the PCVR version of IEYTD2 (works both for Steam and Meta Horizon)
 ## Installation
 
 Head on over to the [MelonLoader releases page](https://github.com/LavaGang/MelonLoader/releases/latest) and download the installer for your OS.
@@ -26,7 +26,7 @@ Start the game and that's it!
 Run the MelonLoader installer .exe file again, choose I Expect You to Die 2, click Uninstall.
 
 ## Compilation
-This is for advanced users only. If your looking to just use this mod, see above.
+This is for advanced users only. If you’re looking to just use this mod, see above.
 
 - Install MelonLoader and launch the game once
 - Clone the repository
